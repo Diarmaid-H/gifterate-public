@@ -1,0 +1,104 @@
+@font-face {
+  font-family: Montserrat;
+  src: url("../src/assets/fonts/Montserrat-Regular.ttf");
+}
+@import "tailwindcss";
+
+/* @theme {
+  --animation-infinite-scroll: infinite-scroll 40s linear infinite;
+
+    @keyframes infinite-scroll {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(calc(-50%));
+      }
+    }
+} */
+
+@theme {
+  /* --font-raleway: "Raleway", sans-serif;
+  --font-inter: "Inter", sans-serif; */
+  /* --font-montserrat: "Montserrat", sans-serif; */
+  --font-montserrat: Montserrat, "sans-serif";
+}
+
+@keyframes infinite-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(calc(-50%));
+  }
+}
+
+@keyframes fadeOut {
+  0% {
+    opacity: 1
+  }
+  100% {
+    opacity: 0
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0
+  }
+  100% {
+    opacity: 1
+  }
+}
+
+@layer utilities {
+  .animate-infinite-scroll {
+    animation: infinite-scroll 80s linear infinite;
+  }
+}
+
+.custom-scrollbar {
+  @apply overflow-y-auto;
+}
+
+/* Remove scrollbar arrows */
+.custom-scrollbar::-webkit-scrollbar-button {
+  display: none;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  margin: 30px 0; /* Adds space at the top and bottom */
+}
+
+/* Scrollbar track (background) */
+.custom-scrollbar::-webkit-scrollbar-track {
+  @apply bg-white/50 rounded-lg; /* Light transparent track */
+}
+
+/* Scrollbar thumb (the draggable part) */
+.custom-scrollbar::-webkit-scrollbar {
+  @apply w-2; /* Adjust width */
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  @apply bg-[#4e39d8]/50 rounded-lg; /* Semi-transparent purple */
+  height: 50px !important;
+  min-height: 40px !important; 
+  max-height: 70px !important;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  @apply bg-[#4e39d8]/80; /* Darker on hover */
+}
+
+
+:root {
+  font-family: 'Raleway', 'Montserrat', 'Inter', 'sans-serif';
+}
+
+body {
+  background-image: linear-gradient(to right, #4e39d8, #d90368);
+}
+
+
+

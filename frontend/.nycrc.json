@@ -1,0 +1,16 @@
+{
+  "reporter": ["text", "html"],
+  "all": true,
+  "exclude": [
+    "**/*.cy.ts",
+    "cypress/",
+    "vite.config.ts",
+    "vitest.config.ts",
+    "vitest.setup.ts",
+    "**/*.test.ts",
+    "**/*.test.tsx"
+  ],
+  "extension": [".ts", ".tsx"],
+  "report-dir": "./coverage",
+  "temp-dir": "./.nyc_output"
+}

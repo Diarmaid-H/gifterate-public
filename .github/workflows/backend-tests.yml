@@ -1,0 +1,56 @@
+name: Backend Tests
+
+on:
+  push:
+    branches: [main, staging] # runs the tests whenever pushed to either staging or main branch
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: backend
+
+    services:
+      postgres:
+        image: postgres:15
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: gifterate_test_db
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd="pg_isready -U postgres"
+          --health-interval=10s
+          --health-timeout=5s
+          --health-retries=5
+
+    env:
+      DATABASE_URL: postgres://postgres:postgres@localhost:5432/gifterate_test_db
+      NODE_ENV: test
+      EMAIL_USER: ${{ secrets.EMAIL_USER }}
+      EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
+      ETSY_API_KEY: ${{ secrets.ETSY_API_KEY }}
+      FRONTEND_URL: http://localhost:5173
+      JWT_SECRET: ${{ secrets.JWT_SECRET }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: 20
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run database migrations
+        run: npx sequelize-cli db:migrate --config config/sequelizeConfig.js
+
+      - name: Run tests with coverage
+        run: npm run test:coverage

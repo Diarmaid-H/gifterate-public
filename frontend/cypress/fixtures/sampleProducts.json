@@ -1,0 +1,10 @@
+[
+  {
+    "id": "1",
+    "title": "Sample Gift",
+    "priceEur": 29.99,
+    "imageUrl": "https://via.placeholder.com/300",
+    "link": "https://example.com",
+    "location": "Ireland"
+  }
+]

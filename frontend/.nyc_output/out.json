@@ -1,0 +1,371 @@
+{
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/vite-env.d.ts": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/vite-env.d.ts",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/data/questionsData.ts": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/data/questionsData.ts",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/utils/shuffleArray.ts": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/utils/shuffleArray.ts",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/App.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/App.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/AppRoutes.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/AppRoutes.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/main.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/main.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/AboutCTA.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/AboutCTA.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/AboutHero.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/AboutHero.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/AboutHowItWorks.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/AboutHowItWorks.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/AboutStory.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/AboutStory.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/AccountLayout.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/AccountLayout.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/AdminProductCard.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/AdminProductCard.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/AdminProductGrid.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/AdminProductGrid.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/Button.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/Button.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/Footer.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/Footer.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/ForgotPasswordForm.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/ForgotPasswordForm.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/Hero.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/Hero.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/HomeCards.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/HomeCards.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/HomeCTA.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/HomeCTA.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/HowItWorks.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/HowItWorks.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/Info.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/Info.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/LoadingSpinner.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/LoadingSpinner.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/LoginForm.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/LoginForm.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/Navbar.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/Navbar.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/ProductCard.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/ProductCard.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/ProductGrid.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/ProductGrid.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/QuestionBox.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/QuestionBox.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/QuestionnaireInstructionsModal.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/QuestionnaireInstructionsModal.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/SignUpConfirmation.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/SignUpConfirmation.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/SignupForm.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/SignupForm.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/TermsModal.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/components/TermsModal.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/pages/About.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/pages/About.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/pages/Account.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/pages/Account.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/pages/AllProducts.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/pages/AllProducts.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/pages/Home.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/pages/Home.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/pages/Login.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/pages/Login.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/pages/NoPage.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/pages/NoPage.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/pages/Questions.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/pages/Questions.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/pages/RecommendedProducts.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/pages/RecommendedProducts.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/pages/ResetPassword.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/pages/ResetPassword.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/pages/SignUp.tsx": {
+    "path": "C:/Users/user/Documents/gifterate-frontend-vite/frontend/src/pages/SignUp.tsx",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  }
+}

@@ -1,0 +1,502 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for utils/Helpers/searchTermMap.js</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../prettify.css" />
+    <link rel="stylesheet" href="../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../index.html">All files</a> / <a href="index.html">utils/Helpers</a> searchTermMap.js</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>140/140</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>0/0</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>0/0</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>140/140</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line high'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a>
+<a name='L102'></a><a href='#L102'>102</a>
+<a name='L103'></a><a href='#L103'>103</a>
+<a name='L104'></a><a href='#L104'>104</a>
+<a name='L105'></a><a href='#L105'>105</a>
+<a name='L106'></a><a href='#L106'>106</a>
+<a name='L107'></a><a href='#L107'>107</a>
+<a name='L108'></a><a href='#L108'>108</a>
+<a name='L109'></a><a href='#L109'>109</a>
+<a name='L110'></a><a href='#L110'>110</a>
+<a name='L111'></a><a href='#L111'>111</a>
+<a name='L112'></a><a href='#L112'>112</a>
+<a name='L113'></a><a href='#L113'>113</a>
+<a name='L114'></a><a href='#L114'>114</a>
+<a name='L115'></a><a href='#L115'>115</a>
+<a name='L116'></a><a href='#L116'>116</a>
+<a name='L117'></a><a href='#L117'>117</a>
+<a name='L118'></a><a href='#L118'>118</a>
+<a name='L119'></a><a href='#L119'>119</a>
+<a name='L120'></a><a href='#L120'>120</a>
+<a name='L121'></a><a href='#L121'>121</a>
+<a name='L122'></a><a href='#L122'>122</a>
+<a name='L123'></a><a href='#L123'>123</a>
+<a name='L124'></a><a href='#L124'>124</a>
+<a name='L125'></a><a href='#L125'>125</a>
+<a name='L126'></a><a href='#L126'>126</a>
+<a name='L127'></a><a href='#L127'>127</a>
+<a name='L128'></a><a href='#L128'>128</a>
+<a name='L129'></a><a href='#L129'>129</a>
+<a name='L130'></a><a href='#L130'>130</a>
+<a name='L131'></a><a href='#L131'>131</a>
+<a name='L132'></a><a href='#L132'>132</a>
+<a name='L133'></a><a href='#L133'>133</a>
+<a name='L134'></a><a href='#L134'>134</a>
+<a name='L135'></a><a href='#L135'>135</a>
+<a name='L136'></a><a href='#L136'>136</a>
+<a name='L137'></a><a href='#L137'>137</a>
+<a name='L138'></a><a href='#L138'>138</a>
+<a name='L139'></a><a href='#L139'>139</a>
+<a name='L140'></a><a href='#L140'>140</a></td><td class="line-coverage quiet"><span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span></td><td class="text"><pre class="prettyprint lang-js">//Need to add filtering here or elsewhere for unselected tv shows, movies, and games.
+&nbsp;
+export const interestSearchTerms = {
+   "Female": ["vase", "flower", "pamper", "spa", "beauty", "hairdryer", "relax"],
+&nbsp;
+   "Creative": ["art supplies", "sketchbook", "calligraphy set", "diy kit", "painting set", "creative puzzle", "design tools"],
+   "Practical": ["multi-tool", "planner", "reusable bottle", "coffee flask", "portable charger", "foldable bag", "minimalist wallet", "backpack", "socks", "screwdriver", "dickies"],
+   "Funny": ["funny mug", "water gun", "funny", "cards against humanity", ],
+   "Adventurous": ["travel case", "hiking backpack", "go pro", "portable stove", "rucksack", "hiking boots", "camping hammock", "waterproof bag", "waterproof", "power bank"],
+   "Sentimental": ["personalised gift", "digital photo frame", "engraved jewellery", "personalised", "custom star map", "keepsake box"],
+   "Organised": ["weekly planner", "food container", "storage", "smart watch", "desk organiser", "garmin", "packing cubes", "smart ring", "power bank"],
+   "Relaxed": ["plants", "plant"],
+   "Ambitious": ["productivity", "motivation", "timer"],
+   "Outgoing": ["party game", "portable speaker", "cocktail set", "travel bag", "instax", "stylish sunglasses"],
+   "Homebody": ["loungewear", "hot chocolate set", "fuzzy socks", "slippers", "home projector", "comfy hoodie", "aromatherapy diffuser", "onesie", "lamp", "blanket", "throw", "cheese board", "dinner set"],
+   "Outdoorsy": ["water bottle", "running shoes", "hiking boots", "tent", "sleeping bag", "wetsuit", "trekking poles", "waterproof"],
+   "Stylish":["hair dryer", "skincare", "moisturiser", "hair straightener", "sunglasses", "watch", "weekend bag", "gua sha", "neon"],
+&nbsp;
+   "Clothing": ["hoodie", "t-shirt", "jacket", "sweatshirt", "coat", "Levi's"],
+   "Jewellery": ["bracelet", "necklace", "ring", "personalized jewellery", "earrings", "purse"],
+   "Footwear": ["trainers", "hiking boots", "leather boots", "adidas gazelle", "adidas original"],
+   "Hats": ["beanie", "bucket hat", "snapback cap", "fedora", "baseball cap"],
+   "Sunglasses": ["polarized sunglasses", "fashion sunglasses", "retro sunglasses", "UV protection shades"],
+   "Watches": ["smartwatch", "minimalist watch", "sports watch", "leather strap watch", "watch", "boss watch", "armani watch", "klein watch", "timex watch"],
+   "Handbags": ["handbag", "purse", "satchel", "orla kiely"],
+   "Wallets": ["wallet", "personalised wallet"],
+   "Purses": ["purse", "clutch", "wallet"],
+   "Scarves": ["scarf", "shawl", "pashmina"],
+&nbsp;
+   "Walking": ["walking shoes", "step tracker", "lightweight jacket", "walking poles", "reflective gear", "backpack"],
+   "Running": ["running shoes", "compression socks", "hydration", "running", "sports watch", "massager", "water bottle", "garmin", "merino", "sport sunglasses"],
+   "Hiking": ["hiking boots", "hiking backpack", "trekking poles", "GPS watch", "thermal water bottle", "waterproof jacket", "hiking backpack", "cooler", "merino", "trekking"],
+   "Camping": ["wolf-garten", "hammock", "portable stove", "tent", "sleeping mat", "sleeping bag", "water bottle", "cooler", "trekking"],
+   "Gardening": ["gardening gloves", "planter set", "watering pot", "gardening tools", "kneeling pad", "sprayer", "gardening", "radio", "irrigation", "planter", "merino", "bee house", "bird house"],
+   "Swimming": ["swimwear", "waterproof headphones", "dry bag", "towel robe", "dryrobe", "wetsuit"],
+   "Fishing": ["fish finder", "fishing", "radio"],
+   "Cycling": ["bicycle", "helmet", "scooter", "cycling", "bike", "cycling water bottle"],
+   "Stargazing": ["telescope", "space light", "gopro"],
+   "Golf": ["golf", "golf polo", "fleece", "golf gloves", "coffee flask", "golf watch", "cooler"],
+   "Surfing": ["wetsuit", "swimming", "dryrobe", "camping stove", "fleece", "go pro"],
+   "Tennis": ["Tennis racket", "Tennis bag", "Tennis shirt", "Tennis shoes", "Tennis"],
+&nbsp;
+   "Photography": ["GoPro", "kodak", "instax", "polaroid", "fujifilm", "kodak", "dji", "drone", "photo frame"],
+   "Cooking": ["knife sharpener", "cast iron pan", "le creuset", "recipe book", "spice rack", "slow cooker", "blender", "cheese board"],
+   "Baking": ["baking set", "mixing bowl", "baking", "bread machine", "waffle maker"],
+   "Painting": ["watercolor set", "paintbrushes", "acrylic paints", "painting", "camera", "paint markers", "paint by numbers"],
+   "Drawing": ["sketchbook", "pencils", "inking pens", "markers", "drawing", "camera", "marker"],
+   "DIY": ["toolkit", "Snickers work pants", "screwdriver", "tools"],
+   "Knitting": ["yarn", "knitting needles", "pattern book", "wool", "knitting"],
+   "Sewing": ["sewing machine", "fabric", "thread kit", "pin cushion", "sewing"],
+   "Lego": ["LEGO", "lego set"],
+   "Calligraphy": ["calligraphy pen", "calligraphy"],
+   "Candle Making": ["candle making kit", "scented oils"],
+   "Photography": ["camera", "instax", "gopro", "disposable camera", "instant camera", "drone camera"],
+&nbsp;
+   "Skincare": ["moisturiser", "serum", "face mask", "skincare set", "facial roller", "natural skincare", "spa kit", "face scrub", "cream"],
+   "Makeup": ["makeup set", "lipstick", "cosmetic bag", "mascara", "blush", "foundation", "makeup brushes", "makeup"],
+   "Grooming / Beard Care": ["beard grooming kit", "shaving kit", "razor set", "beard trimmer", "grooming kit", "aftershave", "mens skincare"],
+   "Haircare": ["silk pillow", "shampoo set", "hair dryer", "hair straightener", "curling wand", "scalp massager"],
+   "Fragrance": ["perfume", "fragrance", "eau de parfum", "cologne"],
+   "Long baths / Soaking": ["bath bomb", "bath salts", "bath set", "aromatherapy oils", "spa gift set"],
+&nbsp;
+   "PC Gaming": ["gaming mouse", "mechanical keyboard", "RGB lighting", "gaming chair", "gaming desk", "gaming hoodie", "gaming headset", "vr headset"],
+   "Console Gaming": ["controller", "gaming headset", "console stand", "Nintendo Switch", "gaming chair", "gaming hoodie", "rgb lighting"],
+   "Arcade Games": ["arcade", "arcade games"],
+   "Smartphones": ["face tracking phone stand", "phone stand", "power bank", "Bluetooth earbuds", "xiaomi", "samsung", "iPhone", "airpods", "nothing phone"],
+   "Laptops": ["laptop", "tablet", "laptop bag"],
+   "Speakers": ["Bluetooth speaker", "smart speaker", "soundbar", "waterproof speaker", "turntable"],
+   "Smart Gadgets": ["security cam", "smart plug", "smart home hub", "video doorbell", "fitness tracker", "smart heater", "drone", "3d printer", "massager", "tablet", "vr headset", "electric bike", "electric scooter", "air purifier", "sodastream"],
+   "E-bikes &amp; E-scooters": ["e-bike", "ebike", "electric bike", "e-scooter", "electric scooter"],
+   "Projectors": ["projector", "portable projector", "hd projector"],
+   "Tech Accessories": ["phone stand", "wireless charger", "cable holder", "airpods", "usb hub", "charging dock", "power bank", "face tracking"],
+   "Streaming Devices": ["fire stick", "chromecast", "streaming"],
+   "Tablets &amp; eReaders": ["ipad", "tablet", "kindle", "e-reader"],
+&nbsp;
+&nbsp;
+   "TV &amp; Movies": ["soundbar", "LED backlights", "projector", "streaming stick", "tablet", "sound bar"],
+   "Music": ["Bluetooth speaker", "vinyl record player", "headphones", "turntable", "guitar", "keyboard", "music"],
+   "Board Games": ["Chess", "board game", "jenga", "cards", "playing cards", "cards against humanity", "uno", "murder mystery"],
+   "Puzzles": ["puzzle", "jigsaw"],
+   "Reading": ["book light", "Kindle", "bookstand", "reading light", "reading cushion", "lamp", "shoulder massager", "bookshelf"],
+   "Card Games": ["playing cards", "cards", "poker", "cards against humanity"],
+   "Lego": ["lego", "lego set"],
+   "Tarot/Astrology": ["tarot", "tarot", "astrology"],
+&nbsp;
+   "Throws": ["throw", "blanket", "weighted blanket", "massager", "skincare", "air purifier"],
+   "Rugs": ["rug", "throw", "floor mat", "air purifier"],
+   "Candles": ["scented candle", "candle set", "soy wax candle"],
+   "Lights": ["lights", "lamps", "sunset lamp", "LED strip lights", "touch lamp", "light", "lamp"],
+   "Art Prints": ["art print", "print", "abstract wall art", "poster", "wall art", "painting", "photo frame"],
+   "Cushions": ["cushion", "pillow", "cushion", "personalised cushion"],
+   "Plants": ["plant", "plant pot", "watering", "air purifier"],
+   "Pottery": ["dinner", "scandi", "dinnerware", "vase", "porcelain", "china", "denby"],
+   "Scents": ["Rituals", "Essential Oils", "Candle", "Diffuser", "gua sha", "Jo Malone", "candle making kit", "mist"],
+&nbsp;
+   "Gym": ["resistance bands", "gym bag", "water bottle", "protein shaker", "workout gloves", "pullup", "pull up", "weights", "activewear", "training", "gym", "massager", "workout"],
+   "Weightlifting": ["lifting belt", "dumbbells", "wrist wraps", "weights", "pull up", "pullup", "exercise", "massager", "workout", "water bottle"],
+   "Yoga": ["yoga mat", "yoga block", "yoga", "massager", "tumbler", "gua sha"],
+   "Pilates": ["resistance band set", "tumbler", "skincare", "gua sha"],
+   "Martial Arts": ["boxing gloves", "boxing"],
+   "Home Workouts": ["dumbbell", "pull-up bar", "resistance bands", "pull up", "exercise", "massager", "skipping rope", "bluetooth speaker", "exercise bike", "ice bath", "workout", "smart ring"],
+   "Meal Prep": ["food containers", "slow cooker", "blender", "smoothie", "kitchen", "water bottle", "storage", "pan"],
+   "Heat Therapy": ["sauna", "sauna", "heating pad"],
+   "Cold Therapy": ["ice bath", "ice bath"],
+&nbsp;
+   "Tea": ["tea set", "teapot", "tea strainer", "teabag", "tea leaves", "kettle"],
+   "Coffee": ["French press", "espresso", "coffee flask", "coffee machine", "coffee mug", "tumbler", "barista", "milk frother", "kettle"],
+   "Tea &amp; Coffee": ["tea set", "teapot", "tea strainer", "teabag", "tea leaves", "French press", "espresso", "coffee flask", "coffee machine", "coffee mug", "barista", "milk frother", "kettle"],
+   "Whiskey": ["whiskey", "whiskey"],
+   "Gin": ["gin", "gin"],
+   "Wine": ["wine", "wine"],
+   "Beer": ["beer", "beer", "jerry can"],
+  
+   "Trouble sleeping": ["white noise machine", "eye mask", "weighted blanket", "pillow spray", "skincare", "sunrise alarm", "earplugs", "ear plug", "sauna"],
+   "Feeling stressed": ["diffuser", "massager", "fidget", "journal", "mist", "candle"],
+   "Low energy": ["massager", "yoga", "water bottle", "coffee", "smoothie", "ice bath"],
+   "Screen time": ["blue light glasses", "phone stand", "book lamp", "book light", "timer box"],
+   "Difficulty relaxing": ["scented candles", "bath", "herbal tea", "massage", "massager", "skincare", "mist", "sauna"],
+   "Staying organised": ["planner", "organiser"],
+   "Feeling too hot": ["fan", "ice bath", "cooling"],
+   "Feeling too cold": ["heated blanket", "thermal socks", "sauna", "hot water bottle", "heated mug", "beanie hat", "aran jumper"],
+   "Rain": ["waterproof", "waterproof bag", "waterproof jacket"],
+   "Staying focused": ["fidget toy", "timer", "desk organiser", "noise cancelling"],
+&nbsp;
+   "Yes — dog(s)": ["pet toy", "pet feeding", "pet feeder", "pet tracker", "pet cam", "pet portrait", "air purifier"],
+   "Yes — cat(s)": ["pet toy", "pet feeding", "pet feeder", "pet tracker", "pet cam", "pet portrait", "air purifier"],
+   "Yes — other pets": ["pet toy", "pet feeding", "pet feeder", "pet tracker", "pet cam", "pet portrait", "air purifier"],
+&nbsp;
+   "Sustainability": ["water bottle", "eco-friendly", "zero waste", "reusable", "recycled", "natural", "bamboo"],
+   "Health &amp; well-being": ["massage gun", "acupressure mat", "smart ring", "garmin", "water bottle", "skincare", "gua sha"],
+   "Creativity": ["art", "paint set", "sketchbook", "calligraphy set", "puzzle", "camera", "3d printer"],
+   "Comfort &amp; Relaxation": ["weighted blanket", "scented candle", "bath bomb set", "hot water bottle", "herbal tea", "sleep mask", "massager", "onesie", "heated blanket", "skincare", "face mask", "moisturiser", "dressing gown"],
+   "Style &amp; Aesthetics": ["minimalist watch", "scandi", "dinnerware", "pottery", "designer mug", "bowl", "orla kiely"],
+   "Adventure": ["travel case", "packing cubes", "power bank", "bike", "sleeping bag"],
+   "Animal Welfare": ["vegan", "faux leather"], 
+   "Adventure": ["adventure", "travel scratch map", "hiking book", "camping", "rucksack"], 
+   "Fun &amp; Playfulness": ["water gun", "spikeball", "bowling", "swingball", "board game", "playing cards", "table tennis"],
+&nbsp;
+   "Yes - playful": ["Water gun", "table tennis", "spikeball", "basketball", "boxing headband", "lego", "arcade", "swingball", "murder mystery", "darts"]
+};</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2025-08-20T22:43:57.844Z
+            </div>
+        <script src="../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../sorter.js"></script>
+        <script src="../../block-navigation.js"></script>
+    </body>
+</html>
+    
